@@ -3,6 +3,8 @@
 
 אי לכך אנו מפרסמים אפליקציה פשוטה זו העונה על דרישות הטופס שניתן במספר צעדים פשוטים לפרוס אותה בארגון. 
 
+## [להוראות ההתקנה וקבצי הפריסה](https://github.com/meronf/Covid-19-HealthDeclaration)
+
 ![](https://github.com/meronf/Covid-19-HealthDeclaration/blob/master/SC1.png)
 ![](https://github.com/meronf/Covid-19-HealthDeclaration/blob/master/SC2.png)
 
